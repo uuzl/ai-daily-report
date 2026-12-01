@@ -1,29 +1,29 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T06:59:33.103Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T14:58:59.903Z",
   "totalItems": 1,
   "items": [
     {
-      "id": "news-1796021973103-0",
-      "title": "A Pakistani user challenged ChatGPT with a riddle – Can AI learn from humans? - Feature requests - OpenAI Developer Community",
-      "summary": "2026 &lt;/td&gt; &lt;/tr&gt; &lt;tr class=\"topic-list-item\" id=\"topic-list-item-1405127\"&gt; &lt;td class=\"main-link\" itemprop='itemListElement' items...",
-      "url": "https://community.openai.com/t/a-pakistani-user-challenged-chatgpt-with-a-riddle-can-ai-learn-from-humans/1422788",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/a-pakistani-user-challenged-chatgpt-with-a-riddle-can-ai-learn-from-humans/1422788",
-      "credibility": "P0",
-      "publishedAt": "2026-11-29T21:45:41.000Z",
+      "id": "news-1796137139903-0",
+      "title": "EoL3D: A Dataset and Benchmark for End-of-Life Desktop Disassembly",
+      "summary": "## LLM Usage Statement\n\nOpenAI’s ChatGPT assists with grammar checking and draft formulation. OpenAI’s Codex assists with QA pair building, coding, an...",
+      "url": "https://arxiv.org/html/2611.41449",
+      "source": "arxiv",
+      "sourceUrl": "https://arxiv.org/html/2611.41449",
+      "credibility": "P2",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
-        "GPT",
-        "AI"
+        "Claude",
+        "GPT"
       ]
     }
   ],
   "highlights": {
-    "p0Count": 1,
+    "p0Count": 0,
     "p1Count": 0,
-    "p2Count": 0
+    "p2Count": 1
   },
-  "summary": "🔥 官方动态：1条（community等）"
+  "summary": ""
 }
