@@ -1,165 +1,29 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T20:42:15.260Z",
-  "totalItems": 10,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T00:18:45.364Z",
+  "totalItems": 1,
   "items": [
     {
-      "id": "news-1796244135260-7",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens - TechCrunch",
-      "summary": "Perplexity was able to fend off the attack successfully, but the report still makes for quite a read. It’s a reminder of just how bewildering an AI-po...",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "id": "news-1796343525364-0",
+      "title": "ChatGPT Turns 4: OpenAI Faces Its Worst Year Since Launch",
+      "summary": "According to a report released by venture capital firm Menlo Ventures in November this year, Anthropic's market share in enterprise large model API sp...",
+      "url": "https://eu.36kr.com/en/p/4095825654759937",
+      "source": "eu",
+      "sourceUrl": "https://eu.36kr.com/en/p/4095825654759937",
       "credibility": "P2",
-      "publishedAt": "2026-12-02T19:29:16.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796244135260-6",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat - TechCrunch",
-      "summary": "In your talk, you cited research showing how often AI judges will change their mind when contradicted by another model, or even just when asked the sa...",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-02T17:02:00.000Z",
-      "category": "tech",
-      "tags": [
-        "Claude",
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "news-1796244135260-2",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus - TechCrunch",
-      "summary": "OpenAI said on Wednesday that subscribers to ChatGPT Plus will be able to use its Dots agent, which first launched in September in response to other p...",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-02T14:35:00.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796244135260-1",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time - TechCrunch",
-      "summary": "Amazon Web Services and its close partner Anthropic announced Tuesday at the AWS re:Invent conference that enterprise customers will be able to run Cl...",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-02T14:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "Claude",
-        "AI",
-        "TPU"
-      ]
-    },
-    {
-      "id": "news-1796244135260-9",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture - TechCrunch",
-      "summary": "Accenture is the latest U.S. technology company to partner with Reliance to build AI products. Last year, the Indian conglomerate announced a $100 mil...",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-02T13:01:50.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796244135260-4",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents - TechCrunch",
-      "summary": "Ora is also working with Google, Anthropic, and OpenAI on research and standards for how AI agents interact with online services, Elovic said.\n\nPlus, ...",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "news-1796244135260-8",
-      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund - TechCrunch",
-      "summary": "Berlin-based deep tech VC firm Planet A has raised a second fund that differs from its first vintage in two notable ways: it is bigger — €200 million ...",
-      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-02T07:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796244135260-0",
-      "title": "You can now use Claude by talking to your Apple Watch - TechCrunch",
-      "summary": "Users will need a watch that runs watchOS 26, and functionality also requires that the user have a paired iPhone with the latest version of Claude on ...",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-01T23:25:16.000Z",
-      "category": "tech",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "category": "product",
       "tags": [
         "OpenAI",
         "Claude",
         "GPT"
-      ]
-    },
-    {
-      "id": "news-1796244135260-3",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder - TechCrunch",
-      "summary": "So far, the only bidder that has been disclosed is the anonymous Smirks and Pangs Acquisition LLC, which was incorporated in Delaware one day before C...",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-01T21:21:29.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796244135260-5",
-      "title": "There’s a lot of open-source robotics data all of a sudden - TechCrunch",
-      "summary": "Posted:\n\n# There’s a lot of open-source robotics data all of a sudden\n\nHugging Face released its semi-annual State of Open Source report on Tuesday, a...",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-01T20:50:04.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
       ]
     }
   ],
   "highlights": {
     "p0Count": 0,
     "p1Count": 0,
-    "p2Count": 10
+    "p2Count": 1
   },
   "summary": ""
 }
