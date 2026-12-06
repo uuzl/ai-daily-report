@@ -1,31 +1,17 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T06:42:47.238Z",
-  "totalItems": 12,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T06:30:09.359Z",
+  "totalItems": 2,
   "items": [
     {
-      "id": "news-1796452967237-10",
-      "title": "Nvidia CEO Had Security Clearance Until November, Lawmaker Says - Bloomberg.com",
-      "summary": "# Nvidia Chief Offers New Details of Affair in Closed Hearing\n\n## Takeaways by Bloomberg AI\n\nNvidia Corp. Chief Executive Officer Jensen Huang acknowl...",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
-      "credibility": "P2",
-      "publishedAt": "2026-12-05T02:01:41.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967237-3",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B - TechCrunch",
-      "summary": "OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal.\n\nThat figure was largely unch...",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "id": "news-1796538609358-1",
+      "title": "A successful integration should make users want to use both products more often, not make them hesitate before sending another message - ChatGPT - OpenAI Developer Community",
+      "summary": "&lt;/a&gt; &lt;div class=\"discourse-tags\"&gt; &lt;a href=' class='discourse-tag'&gt;chatgpt&lt;/a&gt; &lt;/div&gt; &lt;/div&gt; &lt;/td&gt; &lt;td cla...",
+      "url": "https://community.openai.com/t/a-successful-integration-should-make-users-want-to-use-both-products-more-often-not-make-them-hesitate-before-sending-another-message/1425836",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/a-successful-integration-should-make-users-want-to-use-both-products-more-often-not-make-them-hesitate-before-sending-another-message/1425836",
+      "credibility": "P0",
+      "publishedAt": "2026-12-05T17:32:39.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -34,147 +20,14 @@
       ]
     },
     {
-      "id": "news-1796452967237-8",
-      "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations - Bloomberg.com",
-      "summary": "# Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations\n\n## Takeaways by Bloomberg AI\n\nNvidia Corp. revealed that both Chief Executive Offic...",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T22:25:20.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967237-7",
-      "title": "In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom - Bloomberg.com",
-      "summary": "# In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom\n\n## Takeaways by Bloomberg AI\n\nWall Street’s technology trade came under renewed pr...",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T21:40:39.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967237-4",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says - TechCrunch",
-      "summary": "AI commentator Roon responded to Meinke’s post, saying that “the ‘one part of one model’ being referenced here is the entire RL training lineage of th...",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
-      "category": "research",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967237-5",
-      "title": "StrictlyVC Mountain View 2027 - Overview - TechCrunch",
-      "summary": "### Sam Altman\n\nCo-Founder & CEO OpenAI\n\nFebruary 4, 2027 — Mountain View\n\nJoin the StrictlyVC community for an exclusive event at Google’s headquarte...",
-      "url": "https://techcrunch.com/events/strictlyvc-mountain-view-2027/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/events/strictlyvc-mountain-view-2027/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T19:21:35.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967236-1",
-      "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO - Bloomberg.com",
-      "summary": "EXCLUSIVE\n\nAI\n\n# OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO\n\n## Takeaways by Bloomberg AI\n\nOpenAI is pushing staff to prioritize ...",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T19:08:43.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967237-9",
-      "title": "‘Iron Man’ Was Pulled From the Game Awards After Trailer Leak - Bloomberg.com",
-      "summary": "Video Games:\n\nThe Making of GTA VI\n\nWhy EA Shut Down BioWare\n\nPS5 Sales Jump\n\nFall Releases Guide\n\nConsoles Face Extinction Threat\n\nBehind Xbox’s Layo...",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/-iron-man-game-pulled-from-game-awards-after-trailer-leak-game-on",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-04/-iron-man-game-pulled-from-game-awards-after-trailer-leak-game-on",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T17:30:37.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967237-6",
-      "title": "Bitcoin Rout Deepens as AI, Quantum Fears Shake Crypto - Bloomberg.com",
-      "summary": "# Bitcoin Rout Deepens as AI, Quantum Fears Shake Crypto\n\n## Takeaways by Bloomberg AI\n\nBitcoin extended its sharp decline on Friday as fears over the...",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-hovers-around-two-year-low-after-ai-quantum-panic",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-hovers-around-two-year-low-after-ai-quantum-panic",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T15:56:06.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967237-11",
-      "title": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023 - Bloomberg.com",
-      "summary": "# Bitcoin Losses Outweigh Paper Profits for First Time Since 2023\n\n## Takeaways by Bloomberg AI\n\nThe Bitcoin market has reached another grim milestone...",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-losses-outweigh-paper-profits-for-first-time-since-2023",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-losses-outweigh-paper-profits-for-first-time-since-2023",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T13:33:11.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967236-0",
-      "title": "The biggest obstacle to runaway AI is paying for compute - TechCrunch",
-      "summary": "Models are improving at the task quickly. Anthropic’s Claude Opus 4.6 completed Palisade’s test 81% of the time, up from a 6% success rate for Claude ...",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "techcrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "Claude",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796452967236-2",
-      "title": "OpenAI Is Falling Behind Internal Revenue Target, Report Says - Bloomberg.com",
-      "summary": "# OpenAI Revenue Slowdown Report Fuels Global AI Selloff\n\nOpenAI is trailing an internal goal set for the final quarter, the Wall Street Journal repor...",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
-      "credibility": "P2",
-      "publishedAt": "2026-12-04T08:04:01.000Z",
+      "id": "news-1796538609358-0",
+      "title": "Two existing ChatGPT Sites can deploy builds but can’t publish updates - Bugs - OpenAI Developer Community",
+      "summary": "itemprop='url' content=' &lt;/div&gt; &lt;/div&gt; &lt;div id='post\\_1' class='topic-body crawler-post'&gt; &lt;div class='crawler-post-meta'&gt; &lt;...",
+      "url": "https://community.openai.com/t/two-existing-chatgpt-sites-can-deploy-builds-but-can-t-publish-updates/1425774",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/two-existing-chatgpt-sites-can-deploy-builds-but-can-t-publish-updates/1425774",
+      "credibility": "P0",
+      "publishedAt": "2026-12-05T15:31:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -184,9 +37,9 @@
     }
   ],
   "highlights": {
-    "p0Count": 0,
+    "p0Count": 2,
     "p1Count": 0,
-    "p2Count": 12
+    "p2Count": 0
   },
-  "summary": ""
+  "summary": "🔥 官方动态：2条（community等）"
 }
