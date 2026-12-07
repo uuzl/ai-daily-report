@@ -1,38 +1,37 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T06:30:09.359Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T06:59:08.774Z",
   "totalItems": 2,
   "items": [
     {
-      "id": "news-1796538609358-1",
-      "title": "A successful integration should make users want to use both products more often, not make them hesitate before sending another message - ChatGPT - OpenAI Developer Community",
-      "summary": "&lt;/a&gt; &lt;div class=\"discourse-tags\"&gt; &lt;a href=' class='discourse-tag'&gt;chatgpt&lt;/a&gt; &lt;/div&gt; &lt;/div&gt; &lt;/td&gt; &lt;td cla...",
-      "url": "https://community.openai.com/t/a-successful-integration-should-make-users-want-to-use-both-products-more-often-not-make-them-hesitate-before-sending-another-message/1425836",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/a-successful-integration-should-make-users-want-to-use-both-products-more-often-not-make-them-hesitate-before-sending-another-message/1425836",
+      "id": "news-1796626748774-1",
+      "title": "OpenAI Platform",
+      "summary": "[](\n\n# Build on the OpenAI API Platform\n\nSign up or login with an OpenAI account to build with the OpenAI API.\n\nEmail address \n\nContinue\n\nOr\n\nContinue...",
+      "url": "https://platform.openai.com/settings/profile/user",
+      "source": "platform",
+      "sourceUrl": "https://platform.openai.com/settings/profile/user",
       "credibility": "P0",
-      "publishedAt": "2026-12-05T17:32:39.000Z",
+      "publishedAt": "2026-12-07T06:59:08.774Z",
       "category": "tech",
       "tags": [
         "OpenAI",
-        "GPT",
         "AI"
       ]
     },
     {
-      "id": "news-1796538609358-0",
-      "title": "Two existing ChatGPT Sites can deploy builds but can’t publish updates - Bugs - OpenAI Developer Community",
-      "summary": "itemprop='url' content=' &lt;/div&gt; &lt;/div&gt; &lt;div id='post\\_1' class='topic-body crawler-post'&gt; &lt;div class='crawler-post-meta'&gt; &lt;...",
-      "url": "https://community.openai.com/t/two-existing-chatgpt-sites-can-deploy-builds-but-can-t-publish-updates/1425774",
+      "id": "news-1796626748774-0",
+      "title": "Please Keep ChatGPT and Codex Usage Limits Separate in December 2026 - #518 by jgm76 - Feature requests - OpenAI Developer Community",
+      "summary": "resources benefits both OpenAI and its customers.&lt;/p&gt; &lt;p&gt;Perhaps the next great achievement in artificial intelligence should not simply b...",
+      "url": "https://community.openai.com/t/please-keep-chatgpt-and-codex-usage-limits-separate-in-december-2026/1411466/518",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/two-existing-chatgpt-sites-can-deploy-builds-but-can-t-publish-updates/1425774",
+      "sourceUrl": "https://community.openai.com/t/please-keep-chatgpt-and-codex-usage-limits-separate-in-december-2026/1411466/518",
       "credibility": "P0",
-      "publishedAt": "2026-12-05T15:31:00.000Z",
+      "publishedAt": "2026-12-06T16:55:41.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
-        "GPT",
-        "AI"
+        "Claude",
+        "GPT"
       ]
     }
   ],
@@ -41,5 +40,5 @@
     "p1Count": 0,
     "p2Count": 0
   },
-  "summary": "🔥 官方动态：2条（community等）"
+  "summary": "🔥 官方动态：2条（platform等）"
 }
