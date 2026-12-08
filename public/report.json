@@ -1,44 +1,29 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T06:59:08.774Z",
-  "totalItems": 2,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T10:17:00.236Z",
+  "totalItems": 1,
   "items": [
     {
-      "id": "news-1796626748774-1",
-      "title": "OpenAI Platform",
-      "summary": "[](\n\n# Build on the OpenAI API Platform\n\nSign up or login with an OpenAI account to build with the OpenAI API.\n\nEmail address \n\nContinue\n\nOr\n\nContinue...",
-      "url": "https://platform.openai.com/settings/profile/user",
-      "source": "platform",
-      "sourceUrl": "https://platform.openai.com/settings/profile/user",
-      "credibility": "P0",
-      "publishedAt": "2026-12-07T06:59:08.774Z",
+      "id": "news-1796725020236-0",
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI ...",
+      "summary": "Nvidia , Microsoft and OpenAI are forming ​a consortium to help users exchange ‌data between different artificial intelligence agents, according to a ...",
+      "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07",
+      "source": "reuters",
+      "sourceUrl": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07",
+      "credibility": "P2",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796626748774-0",
-      "title": "Please Keep ChatGPT and Codex Usage Limits Separate in December 2026 - #518 by jgm76 - Feature requests - OpenAI Developer Community",
-      "summary": "resources benefits both OpenAI and its customers.&lt;/p&gt; &lt;p&gt;Perhaps the next great achievement in artificial intelligence should not simply b...",
-      "url": "https://community.openai.com/t/please-keep-chatgpt-and-codex-usage-limits-separate-in-december-2026/1411466/518",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/please-keep-chatgpt-and-codex-usage-limits-separate-in-december-2026/1411466/518",
-      "credibility": "P0",
-      "publishedAt": "2026-12-06T16:55:41.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "Claude",
-        "GPT"
+        "AI",
+        "Agent"
       ]
     }
   ],
   "highlights": {
-    "p0Count": 2,
+    "p0Count": 0,
     "p1Count": 0,
-    "p2Count": 0
+    "p2Count": 1
   },
-  "summary": "🔥 官方动态：2条（platform等）"
+  "summary": ""
 }
