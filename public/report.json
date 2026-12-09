@@ -1,29 +1,61 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T10:17:00.236Z",
-  "totalItems": 1,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T10:19:45.335Z",
+  "totalItems": 3,
   "items": [
     {
-      "id": "news-1796725020236-0",
-      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI ...",
-      "summary": "Nvidia , Microsoft and OpenAI are forming ​a consortium to help users exchange ‌data between different artificial intelligence agents, according to a ...",
-      "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07",
-      "source": "reuters",
-      "sourceUrl": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07",
-      "credibility": "P2",
-      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "id": "news-1796811585335-0",
+      "title": "ChatGPT Plus December 2026 Update: An Abrupt Loss of Subscription Value at the Expense of Customer Trust - ChatGPT - OpenAI Developer Community",
+      "summary": "It should not assume that customers will automatically spend more whenever the services they already purchase become increasingly restrictive.&lt;/p&g...",
+      "url": "https://community.openai.com/t/chatgpt-plus-december-2026-update-an-abrupt-loss-of-subscription-value-at-the-expense-of-customer-trust/1427876",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/chatgpt-plus-december-2026-update-an-abrupt-loss-of-subscription-value-at-the-expense-of-customer-trust/1427876",
+      "credibility": "P0",
+      "publishedAt": "2026-12-09T03:39:14.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
-        "AI",
-        "Agent"
+        "Claude",
+        "GPT"
+      ]
+    },
+    {
+      "id": "news-1796811585335-1",
+      "title": "Update-aware reasoning in an internal OpenAI model | OpenAI",
+      "summary": "Skip to main content\n*   Research\n*   Products\n*   Business\n*   Developers\n*   Company\n*   Foundation(opens in a new window)\nLog inTry ChatGPT(opens i...",
+      "url": "https://openai.com/safety-alignment/update-aware-reasoning",
+      "source": "openai",
+      "sourceUrl": "https://openai.com/safety-alignment/update-aware-reasoning",
+      "credibility": "P0",
+      "publishedAt": "2026-12-08T20:00:00.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1796811585335-2",
+      "title": "ChatGPT Plus Has Lost Significant Value Since the Unified Usage Update — Approximately 10 Text Responses Before Hitting My Limit - ChatGPT - OpenAI Developer Community",
+      "summary": "believe this latest usage update is one of the worst business decisions OpenAI has made since I became a customer.&lt;/p&gt; &lt;p&gt;I pay $20 per mo...",
+      "url": "https://community.openai.com/t/chatgpt-plus-has-lost-significant-value-since-the-unified-usage-update-approximately-10-text-responses-before-hitting-my-limit/1427579",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/chatgpt-plus-has-lost-significant-value-since-the-unified-usage-update-approximately-10-text-responses-before-hitting-my-limit/1427579",
+      "credibility": "P0",
+      "publishedAt": "2026-12-08T16:00:32.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
       ]
     }
   ],
   "highlights": {
-    "p0Count": 0,
+    "p0Count": 3,
     "p1Count": 0,
-    "p2Count": 1
+    "p2Count": 0
   },
-  "summary": ""
+  "summary": "🔥 官方动态：3条（community等）"
 }
