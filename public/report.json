@@ -1,105 +1,45 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T13:38:52.711Z",
-  "totalItems": 6,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T14:10:14.165Z",
+  "totalItems": 2,
   "items": [
     {
-      "id": "news-1796909932710-2",
-      "title": "Updates: ChatGPT Usability - ChatGPT - OpenAI Developer Community",
-      "summary": "# Updates: ChatGPT Usability\nThe more ChatGPT updates the more unusable this once wonderful app is.\n\nGIF creation pitiful when there are so many Gifs ...",
-      "url": "https://community.openai.com/t/updates-chatgpt-usability/1428709",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/updates-chatgpt-usability/1428709",
-      "credibility": "P0",
-      "publishedAt": "2026-12-10T07:08:34.000Z",
+      "id": "news-1796998214165-1",
+      "title": "How AI Agents Refactor, and How We Perceive It",
+      "summary": "This paper investigates PRs created by human developers and five widely-used AI agents, including OpenAI Codex, Devin, GitHub Copilot, Cursor, and Cla...",
+      "url": "https://arxiv.org/html/2612.17282v1",
+      "source": "arxiv",
+      "sourceUrl": "https://arxiv.org/html/2612.17282v1",
+      "credibility": "P2",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
-        "GPT",
+        "Claude",
         "AI"
       ]
     },
     {
-      "id": "news-1796909932710-0",
-      "title": "ChatGPT Plus December 2026 Update: Diminishing Value — At What Cost to Customer Trust? - ChatGPT - OpenAI Developer Community",
-      "summary": "&lt;/div&gt; &lt;div class='post' itemprop=\"text\"&gt; &lt;p&gt;&lt;strong&gt;ChatGPT Plus December 2026 Update: Diminishing Value — At What Cost to Cu...",
-      "url": "https://community.openai.com/t/chatgpt-plus-december-2026-update-diminishing-value-at-what-cost-to-customer-trust/1428410",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/chatgpt-plus-december-2026-update-diminishing-value-at-what-cost-to-customer-trust/1428410",
-      "credibility": "P0",
-      "publishedAt": "2026-12-09T18:13:45.000Z",
+      "id": "news-1796998214165-0",
+      "title": "Validating the Decision Basis of LLM Resume Screeners",
+      "summary": "# Validating the Decision Basis of LLM Resume Screeners\n## References\n- Are Emily and Greg still more employable than Lakisha and Jamal? investigating...",
+      "url": "https://arxiv.org/html/2612.17139",
+      "source": "arxiv",
+      "sourceUrl": "https://arxiv.org/html/2612.17139",
+      "credibility": "P2",
+      "publishedAt": "2026-12-11T06:00:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
         "Claude",
         "GPT"
-      ]
-    },
-    {
-      "id": "news-1796909932710-1",
-      "title": "Recent update has been so bad - ChatGPT - OpenAI Developer Community",
-      "summary": "title='posts'&gt;2&lt;/span&gt; &lt;/td&gt; &lt;td class=\"views\"&gt; &lt;span class='views' title='views'&gt;799&lt;/span&gt; &lt;/td&gt; &lt;td&gt; N...",
-      "url": "https://community.openai.com/t/recent-update-has-been-so-bad/1428322",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/recent-update-has-been-so-bad/1428322",
-      "credibility": "P0",
-      "publishedAt": "2026-12-09T16:43:02.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1796909932710-3",
-      "title": "Randomness in large language models:What researchers need to know (and report)",
-      "summary": "# Randomness in large language models: What researchers need to know (and report)\n## 3 Where the randomness comes from\n### 3.1 Deliberate sampling\nSev...",
-      "url": "https://arxiv.org/html/2607.24372v4",
-      "source": "arxiv",
-      "sourceUrl": "https://arxiv.org/html/2607.24372v4",
-      "credibility": "P2",
-      "publishedAt": "2026-12-10T13:38:52.710Z",
-      "category": "research",
-      "tags": [
-        "OpenAI",
-        "Claude",
-        "GPT"
-      ]
-    },
-    {
-      "id": "news-1796909932710-5",
-      "title": "What and How: A Content-Style Dual-View Framework for ...",
-      "summary": "Abstract. The widespread adoption of large language models (LLM) has led to a proliferation of machine-revised text—such as polished, expanded, or rew...",
-      "url": "https://arxiv.org/html/2612.14875v1",
-      "source": "arxiv",
-      "sourceUrl": "https://arxiv.org/html/2612.14875v1",
-      "credibility": "P2",
-      "publishedAt": "2026-12-10T10:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "news-1796909932710-4",
-      "title": "The Shelf Life of LLM Findings",
-      "summary": "Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities.",
-      "url": "https://arxiv.org/html/2612.14811v1",
-      "source": "arxiv",
-      "sourceUrl": "https://arxiv.org/html/2612.14811v1",
-      "credibility": "P2",
-      "publishedAt": "2026-12-10T07:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "LLM"
       ]
     }
   ],
   "highlights": {
-    "p0Count": 3,
+    "p0Count": 0,
     "p1Count": 0,
-    "p2Count": 3
+    "p2Count": 2
   },
-  "summary": "🔥 官方动态：3条（community等）"
+  "summary": ""
 }
