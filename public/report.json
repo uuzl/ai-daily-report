@@ -1,38 +1,35 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T12:19:38.375Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T13:05:27.426Z",
   "totalItems": 2,
   "items": [
     {
-      "id": "news-1797164378375-1",
-      "title": "Any update on my escalated support case #22619822? - ChatGPT - OpenAI Developer Community",
-      "summary": "# Any update on my escalated support case #22619822?\nHello OpenAI Support Team,\n\nMy case #22619822 was escalated to a Workspace Reactivation Specialis...",
-      "url": "https://community.openai.com/t/any-update-on-my-escalated-support-case-22619822/1430385",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/any-update-on-my-escalated-support-case-22619822/1430385",
+      "id": "news-1797253527426-0",
+      "title": "Manager, Cyber - Applied AI Architect | OpenAI",
+      "summary": "# About the Team\nThe Cybersecurity Specialists team focuses on helping organizations adopt OpenAI technologies across security-critical workflows. The...",
+      "url": "https://openai.com/careers/manager-cyber-applied-ai-architect-singapore",
+      "source": "openai",
+      "sourceUrl": "https://openai.com/careers/manager-cyber-applied-ai-architect-singapore",
       "credibility": "P0",
-      "publishedAt": "2026-12-13T03:25:44.000Z",
+      "publishedAt": "2026-12-14T13:05:27.426Z",
       "category": "tech",
       "tags": [
         "OpenAI",
-        "GPT",
         "AI"
       ]
     },
     {
-      "id": "news-1797164378375-0",
-      "title": "ChatGPT’s Recent “Upgrades” Have Seriously Degraded the User Experience - ChatGPT - OpenAI Developer Community",
-      "summary": "# ChatGPT’s Recent “Upgrades” Have Seriously Degraded the User Experience\n## post by shawn.s.mccoy89 7 hours ago\nI spent months developing a natural w...",
-      "url": "https://community.openai.com/t/chatgpt-s-recent-upgrades-have-seriously-degraded-the-user-experience/1430262",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/chatgpt-s-recent-upgrades-have-seriously-degraded-the-user-experience/1430262",
+      "id": "news-1797253527426-1",
+      "title": "Profile user",
+      "summary": "No information is available for this page.",
+      "url": "https://platform.openai.com/settings/profile/user",
+      "source": "platform",
+      "sourceUrl": "https://platform.openai.com/settings/profile/user",
       "credibility": "P0",
-      "publishedAt": "2026-12-12T21:00:55.000Z",
+      "publishedAt": "2026-12-14T13:05:27.426Z",
       "category": "tech",
       "tags": [
-        "OpenAI",
-        "Claude",
-        "GPT"
+        "AI"
       ]
     }
   ],
@@ -41,5 +38,5 @@
     "p1Count": 0,
     "p2Count": 0
   },
-  "summary": "🔥 官方动态：2条（community等）"
+  "summary": "🔥 官方动态：2条（openai等）"
 }
