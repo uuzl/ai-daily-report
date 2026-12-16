@@ -1,17 +1,33 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T18:54:38.593Z",
-  "totalItems": 6,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T11:21:10.558Z",
+  "totalItems": 5,
   "items": [
     {
-      "id": "news-1797360878592-2",
+      "id": "news-1797420070557-1",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "# Dynamic Weird Machine Programming\n## The frontier is composition\nThe same pattern shows up when people use LLMs for web hacking. Consider an applica...",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "openai",
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "credibility": "P0",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1797420070557-0",
       "title": "AI use is accelerating. So is the gap between companies.",
       "summary": "# AI use is accelerating. So is the gap between companies.\n## Preparing for agentic enterprises in 2027\nWe believe that 2027 will be the year of agent...",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "source": "openai",
       "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
       "credibility": "P0",
-      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -20,90 +36,57 @@
       ]
     },
     {
-      "id": "news-1797360878592-0",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "Skip to main content\n*   Research\n*   Products\n*   Business\n*   Developers\n*   Company\n*   Foundation(opens in a new window)\nLog inTry ChatGPT(opens i...",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "openai",
-      "sourceUrl": "https://openai.com/index/preserving-human-understanding",
-      "credibility": "P0",
-      "publishedAt": "2026-12-14T22:00:00.000Z",
+      "id": "news-1797420070557-2",
+      "title": "SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence",
+      "summary": "# SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence\n## 1 Introduction\n— Werner Heisenberg\n\nWith the rapid ...",
+      "url": "https://arxiv.org/html/2601.04770v3",
+      "source": "arxiv",
+      "sourceUrl": "https://arxiv.org/html/2601.04770v3",
+      "credibility": "P2",
+      "publishedAt": "2026-12-16T11:21:10.557Z",
       "category": "tech",
       "tags": [
         "OpenAI",
-        "GPT",
-        "AI"
+        "Claude",
+        "GPT"
       ]
     },
     {
-      "id": "news-1797360878592-1",
-      "title": "Meet Skydive",
-      "summary": "Skip to main content\n*   Research\n*   Products\n*   Business\n*   Developers\n*   Company\n*   Foundation(opens in a new window)\nLog inTry ChatGPT(opens i...",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "openai",
-      "sourceUrl": "https://openai.com/index/meet-skydive",
-      "credibility": "P0",
-      "publishedAt": "2026-12-14T19:00:00.000Z",
-      "category": "tech",
+      "id": "news-1797420070557-3",
+      "title": "An AI scientist for verifiablewireless communications research",
+      "summary": "# An AI scientist for verifiable wireless communications research\nAgents built on large language models (LLMs) have emerged as a promising approach to...",
+      "url": "https://arxiv.org/html/2612.23943v1",
+      "source": "arxiv",
+      "sourceUrl": "https://arxiv.org/html/2612.23943v1",
+      "credibility": "P2",
+      "publishedAt": "2026-12-16T11:21:10.557Z",
+      "category": "research",
       "tags": [
         "OpenAI",
-        "GPT",
-        "AI"
+        "Claude",
+        "GPT"
       ]
     },
     {
-      "id": "news-1797360878592-4",
-      "title": "When Experimental Economics Meets Large Language Models: Evidence-based Tactics",
-      "summary": "# 3 Study 1: Economic Rationality\n## 3.1 Experimental Design\n##### Model Choice\n\nWe choose four representative LLMs to carry out our tasks:\n(1) GPT-4o...",
+      "id": "news-1797420070557-4",
+      "title": "When Experimental Economics Meets Large Language ...",
+      "summary": "The rise of large language models (LLMs), particularly since the launch of ChatGPT in November 2022, has sparked significant interest in understanding...",
       "url": "https://arxiv.org/html/2505.21371v3",
       "source": "arxiv",
       "sourceUrl": "https://arxiv.org/html/2505.21371v3",
       "credibility": "P2",
-      "publishedAt": "2026-12-15T18:54:38.592Z",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
       "category": "tech",
       "tags": [
-        "OpenAI",
-        "Claude",
-        "GPT"
-      ]
-    },
-    {
-      "id": "news-1797360878592-5",
-      "title": "WriTrace: Bridging Mediation Gaps in LLM-assisted Source-Grounded Authoring",
-      "summary": "# WriTrace: Bridging Mediation Gaps in LLM-assisted Source-Grounded Authoring\n## 1 Introduction\nYet, LLM agents do not provide sufficiently efficient ...",
-      "url": "https://arxiv.org/html/2612.21949v1",
-      "source": "arxiv",
-      "sourceUrl": "https://arxiv.org/html/2612.21949v1",
-      "credibility": "P2",
-      "publishedAt": "2026-12-15T18:54:38.592Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "Claude",
-        "GPT"
-      ]
-    },
-    {
-      "id": "news-1797360878592-3",
-      "title": "Gradient-Guided Smoothing for LLM Safety Defense",
-      "summary": "Large language models (LLMs) such as GPT. Claude (Anthropic, 2024) , have demonstrated remarkable capabilities in natural language processing. Anthrop...",
-      "url": "https://arxiv.org/html/2612.22423",
-      "source": "arxiv",
-      "sourceUrl": "https://arxiv.org/html/2612.22423",
-      "credibility": "P2",
-      "publishedAt": "2026-12-15T10:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "Claude",
         "GPT",
         "LLM"
       ]
     }
   ],
   "highlights": {
-    "p0Count": 3,
+    "p0Count": 2,
     "p1Count": 0,
     "p2Count": 3
   },
-  "summary": "🔥 官方动态：3条（openai等）"
+  "summary": "🔥 官方动态：2条（openai等）"
 }
