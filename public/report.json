@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T05:04:31.833Z",
-  "totalItems": 3,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T04:31:42.268Z",
+  "totalItems": 2,
   "items": [
     {
-      "id": "news-1797483871832-0",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "# How Deutsche Telekom turns conversation into connection\n## What’s next\nThat customer-facing ambition is matched by a broader transformation inside D...",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "id": "news-1797568302267-0",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "# PerfectTed is making AI everyone’s advantage\n## Taking PerfectTed into more markets\nThe next test comes in January 2027, with PerfectTed’s US superm...",
+      "url": "https://openai.com/business/customer-stories/perfectted",
       "source": "openai",
-      "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
       "credibility": "P0",
-      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -20,42 +20,26 @@
       ]
     },
     {
-      "id": "news-1797483871833-1",
-      "title": "How ChatGPT Memory Works and Where to See What It Saved About You",
-      "summary": "ChatGPT isn’t the only chatbot that remembers. Alphabet Inc.’s Gemini can draw on a user’s email and photos if they opt in, and Anthropic PBC made Cla...",
-      "url": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data",
+      "id": "news-1797568302267-1",
+      "title": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+      "summary": "# SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?\nEach run starts from an empty repository and the public documentation, ...",
+      "url": "https://arxiv.org/html/2612.26678v1",
+      "source": "arxiv",
+      "sourceUrl": "https://arxiv.org/html/2612.26678v1",
       "credibility": "P2",
-      "publishedAt": "2026-12-16T22:00:32.000Z",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
         "Claude",
         "GPT"
       ]
-    },
-    {
-      "id": "news-1797483871833-2",
-      "title": "OpenAI Gains Website Access for ChatGPT AI Agents in Push for Mainstream Use - Bloomberg",
-      "summary": "EXCLUSIVE\n\nAI\n\n# OpenAI Says More Websites Grant Access to ChatGPT AI Agents\n\n## Takeaways by Bloomberg AI\n\nOpenAI said it’s been able to persuade mor...",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
-      "source": "bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
-      "credibility": "P2",
-      "publishedAt": "2026-12-16T14:44:46.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
     }
   ],
   "highlights": {
     "p0Count": 1,
     "p1Count": 0,
-    "p2Count": 2
+    "p2Count": 1
   },
   "summary": "🔥 官方动态：1条（openai等）"
 }
