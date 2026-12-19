@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T04:31:42.268Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T04:25:54.215Z",
   "totalItems": 2,
   "items": [
     {
-      "id": "news-1797568302267-0",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "# PerfectTed is making AI everyone’s advantage\n## Taking PerfectTed into more markets\nThe next test comes in January 2027, with PerfectTed’s US superm...",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "openai",
-      "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
+      "id": "news-1797654354214-0",
+      "title": "Recent Update Hurts Workflow and Standard Model Quality - Dots - OpenAI Developer Community",
+      "summary": "# Recent Update Hurts Workflow and Standard Model Quality\nThis final iteration of ChatGPT has been disappointing. It has made my work much slower and ...",
+      "url": "https://community.openai.com/t/recent-update-hurts-workflow-and-standard-model-quality/1440336",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/recent-update-hurts-workflow-and-standard-model-quality/1440336",
       "credibility": "P0",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1797568302267-1",
-      "title": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
-      "summary": "# SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?\nEach run starts from an empty repository and the public documentation, ...",
-      "url": "https://arxiv.org/html/2612.26678v1",
-      "source": "arxiv",
-      "sourceUrl": "https://arxiv.org/html/2612.26678v1",
-      "credibility": "P2",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "publishedAt": "2026-12-18T22:26:15.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
         "Claude",
         "GPT"
       ]
+    },
+    {
+      "id": "news-1797654354214-1",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video | OpenAI",
+      "summary": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.\n\nWith GPT‑Live‑1.2,...",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "openai",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "credibility": "P0",
+      "publishedAt": "2026-12-18T19:00:00.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
     }
   ],
   "highlights": {
-    "p0Count": 1,
+    "p0Count": 2,
     "p1Count": 0,
-    "p2Count": 1
+    "p2Count": 0
   },
-  "summary": "🔥 官方动态：1条（openai等）"
+  "summary": "🔥 官方动态：2条（community等）"
 }
