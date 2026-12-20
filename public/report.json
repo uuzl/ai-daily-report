@@ -1,45 +1,57 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T04:25:54.215Z",
-  "totalItems": 2,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:08:04.408Z",
+  "totalItems": 3,
   "items": [
     {
-      "id": "news-1797654354214-0",
-      "title": "Recent Update Hurts Workflow and Standard Model Quality - Dots - OpenAI Developer Community",
-      "summary": "# Recent Update Hurts Workflow and Standard Model Quality\nThis final iteration of ChatGPT has been disappointing. It has made my work much slower and ...",
-      "url": "https://community.openai.com/t/recent-update-hurts-workflow-and-standard-model-quality/1440336",
+      "id": "news-1797739684408-0",
+      "title": "Dec/14 ChatGPT Update Advertising Improvements While Delivering Diminished Functionality - ChatGPT - OpenAI Developer Community",
+      "summary": "data-qa-question=\"true\" class='topic-body crawler-post'&gt; &lt;div class='crawler-post-meta'&gt; &lt;span class=\"creator\" itemprop=\"author\" itemscope...",
+      "url": "https://community.openai.com/t/dec-14-chatgpt-update-advertising-improvements-while-delivering-diminished-functionality/1442243",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/recent-update-hurts-workflow-and-standard-model-quality/1440336",
+      "sourceUrl": "https://community.openai.com/t/dec-14-chatgpt-update-advertising-improvements-while-delivering-diminished-functionality/1442243",
       "credibility": "P0",
-      "publishedAt": "2026-12-18T22:26:15.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "Claude",
-        "GPT"
-      ]
-    },
-    {
-      "id": "news-1797654354214-1",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video | OpenAI",
-      "summary": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.\n\nWith GPT‑Live‑1.2,...",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "openai",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
-      "credibility": "P0",
-      "publishedAt": "2026-12-18T19:00:00.000Z",
+      "publishedAt": "2026-12-19T20:42:14.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
         "GPT",
         "AI"
       ]
+    },
+    {
+      "id": "news-1797739684408-2",
+      "title": "Combining Chat and Work, New updates and limits",
+      "summary": "Many people have criticized the decision to merge the chat and work features. I was shocked, too. It came as a surprise. Still, the models are evolvin...",
+      "url": "https://community.openai.com/t/combining-chat-and-work-new-updates-and-limits/1442007",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/combining-chat-and-work-new-updates-and-limits/1442007",
+      "credibility": "P0",
+      "publishedAt": "2026-12-19T18:00:00.000Z",
+      "category": "tech",
+      "tags": []
+    },
+    {
+      "id": "news-1797739684408-1",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | TechCrunch",
+      "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We ...",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "credibility": "P2",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "category": "research",
+      "tags": [
+        "Claude",
+        "AI",
+        "LLM"
+      ]
     }
   ],
   "highlights": {
     "p0Count": 2,
     "p1Count": 0,
-    "p2Count": 0
+    "p2Count": 1
   },
   "summary": "🔥 官方动态：2条（community等）"
 }
