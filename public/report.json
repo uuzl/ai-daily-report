@@ -1,58 +1,75 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T05:05:50.252Z",
-  "totalItems": 3,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:04:06.683Z",
+  "totalItems": 4,
   "items": [
     {
-      "id": "news-1798175150252-2",
-      "title": "Profile user",
-      "summary": "No information is available for this page.",
-      "url": "https://platform.openai.com/settings/profile/user",
-      "source": "platform",
-      "sourceUrl": "https://platform.openai.com/settings/profile/user",
+      "id": "news-1798261446683-3",
+      "title": "https://huggingface.co/taylorseries/pathpal-planner-grpo/resolve/adbf65dc5cfb7078082c52fad2e3c57580c72e97/stageb-4b-smoke5/rewards.jsonl?download=true",
+      "summary": "\", \"维1:检索资料显示2024年MSW一区国家线为335分，'320分左右'与最新资料存在偏差，属事实性轻微不准确(minor) | 社会工作硕士同样不考数学，国家线320分左右\", \"维1:用户画像仅标注'毕业设计(开题+中期)'，未给出开题具体时间，规划以'预计'方式推断11月中下旬，属合理...",
+      "url": "https://huggingface.co/taylorseries/pathpal-planner-grpo/resolve/adbf65dc5cfb7078082c52fad2e3c57580c72e97/stageb-4b-smoke5/rewards.jsonl?download=true",
+      "source": "huggingface",
+      "sourceUrl": "https://huggingface.co/taylorseries/pathpal-planner-grpo/resolve/adbf65dc5cfb7078082c52fad2e3c57580c72e97/stageb-4b-smoke5/rewards.jsonl?download=true",
       "credibility": "P0",
-      "publishedAt": "2026-12-25T05:05:50.252Z",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
       "category": "tech",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "news-1798175150252-0",
-      "title": "ChatGPT Plus After the December Update: An 80% Loss in Productivity, a Stalled Commercial Project, and No Technical Explanation - ChatGPT - OpenAI Developer Community",
-      "summary": "Users should also have access to sufficiently detailed per-request usage information to understand why their allowance has been consumed. If incorrect...",
-      "url": "https://community.openai.com/t/chatgpt-plus-after-the-december-update-an-80-loss-in-productivity-a-stalled-commercial-project-and-no-technical-explanation/1447630",
+      "id": "news-1798261446683-1",
+      "title": "Latest topics - OpenAI Developer Community",
+      "summary": "# All latest topics\nTopic list, column headers with buttons are sortable.\n| Topic | Posters | Replies | Views | Activity |\n| --- | --- | --- | --- | -...",
+      "url": "https://community.openai.com/latest?page=1",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/chatgpt-plus-after-the-december-update-an-80-loss-in-productivity-a-stalled-commercial-project-and-no-technical-explanation/1447630",
+      "sourceUrl": "https://community.openai.com/latest?page=1",
       "credibility": "P0",
-      "publishedAt": "2026-12-24T21:36:48.000Z",
+      "publishedAt": "2026-12-25T20:00:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
-        "Claude",
-        "GPT"
+        "GPT",
+        "AI"
       ]
     },
     {
-      "id": "news-1798175150252-1",
-      "title": "Head of Strategic Buying Programs | OpenAI",
-      "summary": "# Head of Strategic Buying Programs\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificia...",
-      "url": "https://openai.com/careers/head-of-strategic-buying-programs-san-francisco",
-      "source": "openai",
-      "sourceUrl": "https://openai.com/careers/head-of-strategic-buying-programs-san-francisco",
+      "id": "news-1798261446683-2",
+      "title": "How to keep using GPT‑5.6 after its retirement in ChatGPT - ChatGPT - OpenAI Developer Community",
+      "summary": "&lt;style&gt; html { overflow-y: revert !important; } #d-splash { display: none; } &lt;/style&gt;",
+      "url": "https://community.openai.com/t/how-to-keep-using-gpt-5-6-after-its-retirement-in-chatgpt/1448202",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/how-to-keep-using-gpt-5-6-after-its-retirement-in-chatgpt/1448202",
       "credibility": "P0",
-      "publishedAt": "2026-12-24T21:00:00.000Z",
+      "publishedAt": "2026-12-25T17:18:58.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798261446683-0",
+      "title": "Usage limit problem in ChatGPT (Plus) - ChatGPT - OpenAI Developer Community",
+      "summary": "title=\"posts\"&gt;6&lt;/span&gt; &lt;/td&gt; &lt;td class=\"views\"&gt; &lt;span class=\"views\" title=\"views\"&gt;1422&lt;/span&gt; &lt;/td&gt; &lt;td&gt; ...",
+      "url": "https://community.openai.com/t/usage-limit-problem-in-chatgpt-plus/1447828",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/usage-limit-problem-in-chatgpt-plus/1447828",
+      "credibility": "P0",
+      "publishedAt": "2026-12-25T06:28:31.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
         "AI"
       ]
     }
   ],
   "highlights": {
-    "p0Count": 3,
+    "p0Count": 4,
     "p1Count": 0,
     "p2Count": 0
   },
-  "summary": "🔥 官方动态：3条（platform等）"
+  "summary": "🔥 官方动态：4条（huggingface等）"
 }
