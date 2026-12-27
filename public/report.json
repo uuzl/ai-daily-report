@@ -1,63 +1,17 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T05:04:06.683Z",
-  "totalItems": 4,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T04:52:48.393Z",
+  "totalItems": 1,
   "items": [
     {
-      "id": "news-1798261446683-3",
-      "title": "https://huggingface.co/taylorseries/pathpal-planner-grpo/resolve/adbf65dc5cfb7078082c52fad2e3c57580c72e97/stageb-4b-smoke5/rewards.jsonl?download=true",
-      "summary": "\", \"维1:检索资料显示2024年MSW一区国家线为335分，'320分左右'与最新资料存在偏差，属事实性轻微不准确(minor) | 社会工作硕士同样不考数学，国家线320分左右\", \"维1:用户画像仅标注'毕业设计(开题+中期)'，未给出开题具体时间，规划以'预计'方式推断11月中下旬，属合理...",
-      "url": "https://huggingface.co/taylorseries/pathpal-planner-grpo/resolve/adbf65dc5cfb7078082c52fad2e3c57580c72e97/stageb-4b-smoke5/rewards.jsonl?download=true",
-      "source": "huggingface",
-      "sourceUrl": "https://huggingface.co/taylorseries/pathpal-planner-grpo/resolve/adbf65dc5cfb7078082c52fad2e3c57580c72e97/stageb-4b-smoke5/rewards.jsonl?download=true",
-      "credibility": "P0",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1798261446683-1",
-      "title": "Latest topics - OpenAI Developer Community",
-      "summary": "# All latest topics\nTopic list, column headers with buttons are sortable.\n| Topic | Posters | Replies | Views | Activity |\n| --- | --- | --- | --- | -...",
-      "url": "https://community.openai.com/latest?page=1",
+      "id": "news-1798347168393-0",
+      "title": "What can we expect to see in the next update? - ChatGPT - OpenAI Developer Community",
+      "summary": "&lt;time class=\"post-time\"&gt; December 26, 2026, 12:14pm &lt;/time&gt; &lt;meta itemprop=\"dateModified\" content=\"2026-12-26T12:14:50Z\"&gt;&lt;/meta&g...",
+      "url": "https://community.openai.com/t/what-can-we-expect-to-see-in-the-next-update/1448605",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/latest?page=1",
+      "sourceUrl": "https://community.openai.com/t/what-can-we-expect-to-see-in-the-next-update/1448605",
       "credibility": "P0",
-      "publishedAt": "2026-12-25T20:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1798261446683-2",
-      "title": "How to keep using GPT‑5.6 after its retirement in ChatGPT - ChatGPT - OpenAI Developer Community",
-      "summary": "&lt;style&gt; html { overflow-y: revert !important; } #d-splash { display: none; } &lt;/style&gt;",
-      "url": "https://community.openai.com/t/how-to-keep-using-gpt-5-6-after-its-retirement-in-chatgpt/1448202",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/how-to-keep-using-gpt-5-6-after-its-retirement-in-chatgpt/1448202",
-      "credibility": "P0",
-      "publishedAt": "2026-12-25T17:18:58.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1798261446683-0",
-      "title": "Usage limit problem in ChatGPT (Plus) - ChatGPT - OpenAI Developer Community",
-      "summary": "title=\"posts\"&gt;6&lt;/span&gt; &lt;/td&gt; &lt;td class=\"views\"&gt; &lt;span class=\"views\" title=\"views\"&gt;1422&lt;/span&gt; &lt;/td&gt; &lt;td&gt; ...",
-      "url": "https://community.openai.com/t/usage-limit-problem-in-chatgpt-plus/1447828",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/usage-limit-problem-in-chatgpt-plus/1447828",
-      "credibility": "P0",
-      "publishedAt": "2026-12-25T06:28:31.000Z",
+      "publishedAt": "2026-12-26T12:02:35.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -67,9 +21,9 @@
     }
   ],
   "highlights": {
-    "p0Count": 4,
+    "p0Count": 1,
     "p1Count": 0,
     "p2Count": 0
   },
-  "summary": "🔥 官方动态：4条（huggingface等）"
+  "summary": "🔥 官方动态：1条（community等）"
 }
