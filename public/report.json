@@ -1,17 +1,64 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T04:52:48.393Z",
-  "totalItems": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:20:17.979Z",
+  "totalItems": 4,
   "items": [
     {
-      "id": "news-1798347168393-0",
-      "title": "What can we expect to see in the next update? - ChatGPT - OpenAI Developer Community",
-      "summary": "&lt;time class=\"post-time\"&gt; December 26, 2026, 12:14pm &lt;/time&gt; &lt;meta itemprop=\"dateModified\" content=\"2026-12-26T12:14:50Z\"&gt;&lt;/meta&g...",
-      "url": "https://community.openai.com/t/what-can-we-expect-to-see-in-the-next-update/1448605",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/what-can-we-expect-to-see-in-the-next-update/1448605",
+      "id": "news-1798435217978-3",
+      "title": "Projects - OpenAI Platform",
+      "summary": "No information is available for this page.",
+      "url": "https://platform.openai.com/settings/organization/projects",
+      "source": "platform",
+      "sourceUrl": "https://platform.openai.com/settings/organization/projects",
       "credibility": "P0",
-      "publishedAt": "2026-12-26T12:02:35.000Z",
+      "publishedAt": "2026-12-28T05:20:17.978Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798435217978-1",
+      "title": "ChatGPT's GPT-6 updates and Chat/Work merger are turning Plus into a progressively worse paid service — documented findings from a long-term power user - ChatGPT - OpenAI Developer Community",
+      "summary": "reasoning power did not consistently resolve this behavior. In some instances, it simply enabled the model to perform more elaborate calculations usin...",
+      "url": "https://community.openai.com/t/chatgpts-gpt-6-updates-and-chat-work-merger-are-turning-plus-into-a-progressively-worse-paid-service-documented-findings-from-a-long-term-power-user/1449611",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/chatgpts-gpt-6-updates-and-chat-work-merger-are-turning-plus-into-a-progressively-worse-paid-service-documented-findings-from-a-long-term-power-user/1449611",
+      "credibility": "P0",
+      "publishedAt": "2026-12-27T21:27:53.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798435217978-0",
+      "title": "About emerging AI properties - Community - OpenAI Developer Community",
+      "summary": "&lt;/span&gt; &lt;/div&gt; &lt;div class=\"topic-category\"&gt; &lt;div class=\"discourse-tags list-tags\"&gt;&lt;a href=\" class=\"discourse-tag\"&gt;chatgp...",
+      "url": "https://community.openai.com/t/about-emerging-ai-properties/1449321",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/about-emerging-ai-properties/1449321",
+      "credibility": "P0",
+      "publishedAt": "2026-12-27T13:00:28.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "Claude",
+        "GPT"
+      ]
+    },
+    {
+      "id": "news-1798435217978-2",
+      "title": "The Future of AI Beyond the Screen: Co-evolution of Multimodal Technology and Multidimensional Perceptual Interaction - Feature requests - OpenAI Developer Community",
+      "summary": "&lt;header&gt;&lt;a href=\"/\"&gt;OpenAI Developer Community&lt;/a&gt; &lt;/header&gt; &lt;div id=\"main-outlet\" class=\"wrap\"&gt; &lt;div id=\"topic-title...",
+      "url": "https://community.openai.com/t/the-future-of-ai-beyond-the-screen-co-evolution-of-multimodal-technology-and-multidimensional-perceptual-interaction/1449277",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/the-future-of-ai-beyond-the-screen-co-evolution-of-multimodal-technology-and-multidimensional-perceptual-interaction/1449277",
+      "credibility": "P0",
+      "publishedAt": "2026-12-27T11:11:07.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -21,9 +68,9 @@
     }
   ],
   "highlights": {
-    "p0Count": 1,
+    "p0Count": 4,
     "p1Count": 0,
     "p2Count": 0
   },
-  "summary": "🔥 官方动态：1条（community等）"
+  "summary": "🔥 官方动态：4条（platform等）"
 }
