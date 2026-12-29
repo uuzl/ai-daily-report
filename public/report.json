@@ -1,32 +1,17 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T05:20:17.979Z",
-  "totalItems": 4,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:24:40.099Z",
+  "totalItems": 10,
   "items": [
     {
-      "id": "news-1798435217978-3",
-      "title": "Projects - OpenAI Platform",
-      "summary": "No information is available for this page.",
-      "url": "https://platform.openai.com/settings/organization/projects",
-      "source": "platform",
-      "sourceUrl": "https://platform.openai.com/settings/organization/projects",
-      "credibility": "P0",
-      "publishedAt": "2026-12-28T05:20:17.978Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1798435217978-1",
-      "title": "ChatGPT's GPT-6 updates and Chat/Work merger are turning Plus into a progressively worse paid service — documented findings from a long-term power user - ChatGPT - OpenAI Developer Community",
-      "summary": "reasoning power did not consistently resolve this behavior. In some instances, it simply enabled the model to perform more elaborate calculations usin...",
-      "url": "https://community.openai.com/t/chatgpts-gpt-6-updates-and-chat-work-merger-are-turning-plus-into-a-progressively-worse-paid-service-documented-findings-from-a-long-term-power-user/1449611",
+      "id": "news-1798525480099-7",
+      "title": "Unresolved OpenAI Support Case #21805573 – Request for Status Update - ChatGPT - OpenAI Developer Community",
+      "summary": "I opened Support Case #21805573 on December 3, 2026, submitted the requested chat details and Meta hold information, and sent follow-up emails on Dece...",
+      "url": "https://community.openai.com/t/unresolved-openai-support-case-21805573-request-for-status-update/1450801",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/chatgpts-gpt-6-updates-and-chat-work-merger-are-turning-plus-into-a-progressively-worse-paid-service-documented-findings-from-a-long-term-power-user/1449611",
+      "sourceUrl": "https://community.openai.com/t/unresolved-openai-support-case-21805573-request-for-status-update/1450801",
       "credibility": "P0",
-      "publishedAt": "2026-12-27T21:27:53.000Z",
+      "publishedAt": "2026-12-29T03:02:45.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -35,14 +20,94 @@
       ]
     },
     {
-      "id": "news-1798435217978-0",
-      "title": "About emerging AI properties - Community - OpenAI Developer Community",
-      "summary": "&lt;/span&gt; &lt;/div&gt; &lt;div class=\"topic-category\"&gt; &lt;div class=\"discourse-tags list-tags\"&gt;&lt;a href=\" class=\"discourse-tag\"&gt;chatgp...",
-      "url": "https://community.openai.com/t/about-emerging-ai-properties/1449321",
+      "id": "news-1798525480099-4",
+      "title": "ChatGPT in a three-dimensional environment - Feature requests - OpenAI Developer Community",
+      "summary": "&lt;meta itemprop=\"keywords\" content=\"chatgpt\"&gt;&lt;/meta&gt; &lt;div&gt;&lt;meta itemprop=\"answerCount\" content=\"1\"&gt;&lt;/meta&gt;&lt;meta itempr...",
+      "url": "https://community.openai.com/t/chatgpt-in-a-three-dimensional-environment/1450798",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/about-emerging-ai-properties/1449321",
+      "sourceUrl": "https://community.openai.com/t/chatgpt-in-a-three-dimensional-environment/1450798",
       "credibility": "P0",
-      "publishedAt": "2026-12-27T13:00:28.000Z",
+      "publishedAt": "2026-12-29T02:46:32.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798525480099-6",
+      "title": "To the open AI product development and engineering teams - ChatGPT / Feature requests - OpenAI Developer Community",
+      "summary": "ChatGPT could retrieve the previously discussed product, confirm the exact item, colour and price, check delivery details and, with the user’s explici...",
+      "url": "https://community.openai.com/t/to-the-open-ai-product-development-and-engineering-teams/1450785",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/to-the-open-ai-product-development-and-engineering-teams/1450785",
+      "credibility": "P0",
+      "publishedAt": "2026-12-29T02:18:29.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798525480099-9",
+      "title": "Daily Papers - Hugging Face",
+      "summary": "# AtmosERC: Modeling Dialogue-Level Affective Atmosphere for Emotion Recognition in Conversation\nEmotion Recognition in Conversation (ERC) aims to pre...",
+      "url": "https://huggingface.co/papers?q=affective+priors",
+      "source": "huggingface",
+      "sourceUrl": "https://huggingface.co/papers?q=affective+priors",
+      "credibility": "P0",
+      "publishedAt": "2026-12-28T20:00:00.000Z",
+      "category": "tech",
+      "tags": [
+        "AI",
+        "LLM",
+        "benchmark"
+      ]
+    },
+    {
+      "id": "news-1798525480099-8",
+      "title": "Daily Papers - Hugging Face",
+      "summary": "# How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches\nAI coding agents write code faster tha...",
+      "url": "https://huggingface.co/papers?q=Opus+5.5",
+      "source": "huggingface",
+      "sourceUrl": "https://huggingface.co/papers?q=Opus+5.5",
+      "credibility": "P0",
+      "publishedAt": "2026-12-28T18:00:00.000Z",
+      "category": "tech",
+      "tags": [
+        "Claude",
+        "AI",
+        "Agent"
+      ]
+    },
+    {
+      "id": "news-1798525480099-0",
+      "title": "Daniel’s Archive — Conceptual Research Note — Silent Model Revision and the Erosion of Accessible Intelligence - ChatGPT - OpenAI Developer Community",
+      "summary": "Anthropic also describes separate targeted training changes to slow advances in specific LLM research capabilities in publicly released models; its in...",
+      "url": "https://community.openai.com/t/daniel-s-archive-conceptual-research-note-silent-model-revision-and-the-erosion-of-accessible-intelligence/1450355",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/daniel-s-archive-conceptual-research-note-silent-model-revision-and-the-erosion-of-accessible-intelligence/1450355",
+      "credibility": "P0",
+      "publishedAt": "2026-12-28T16:54:57.000Z",
+      "category": "research",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798525480099-1",
+      "title": "AI Doesn't Understand Time Yet",
+      "summary": "# AI Doesn't Understand Time Yet\n## References\n020. Anthropic, Claude Opus 5.6 and Claude Sonnet 5.6 System Card, 2026, link\n021. OpenAI, GPT-Ada Syst...",
+      "url": "https://huggingface.co/blog/innovation64/ai-doesnt-understand-time-yet",
+      "source": "huggingface",
+      "sourceUrl": "https://huggingface.co/blog/innovation64/ai-doesnt-understand-time-yet",
+      "credibility": "P0",
+      "publishedAt": "2026-12-28T14:09:44.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -51,14 +116,46 @@
       ]
     },
     {
-      "id": "news-1798435217978-2",
-      "title": "The Future of AI Beyond the Screen: Co-evolution of Multimodal Technology and Multidimensional Perceptual Interaction - Feature requests - OpenAI Developer Community",
-      "summary": "&lt;header&gt;&lt;a href=\"/\"&gt;OpenAI Developer Community&lt;/a&gt; &lt;/header&gt; &lt;div id=\"main-outlet\" class=\"wrap\"&gt; &lt;div id=\"topic-title...",
-      "url": "https://community.openai.com/t/the-future-of-ai-beyond-the-screen-co-evolution-of-multimodal-technology-and-multidimensional-perceptual-interaction/1449277",
+      "id": "news-1798525480099-3",
+      "title": "Progress at the Expense of Quality? OpenAI Must Reconsider Its Model Retirement Policy - Feature requests - OpenAI Developer Community",
+      "summary": "OpenAI Must Reconsider Its Model Retirement Policy\"&gt;&lt;/meta&gt; &lt;link href=\" &lt;meta itemprop=\"position\" content=\"3\"&gt;&lt;/meta&gt; &lt;/sp...",
+      "url": "https://community.openai.com/t/progress-at-the-expense-of-quality-openai-must-reconsider-its-model-retirement-policy/1449993",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/the-future-of-ai-beyond-the-screen-co-evolution-of-multimodal-technology-and-multidimensional-perceptual-interaction/1449277",
+      "sourceUrl": "https://community.openai.com/t/progress-at-the-expense-of-quality-openai-must-reconsider-its-model-retirement-policy/1449993",
       "credibility": "P0",
-      "publishedAt": "2026-12-27T11:11:07.000Z",
+      "publishedAt": "2026-12-28T10:39:39.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798525480099-2",
+      "title": "Formal complaint regarding recent ChatGPT updates and removal of functionality - ChatGPT - OpenAI Developer Community",
+      "summary": "itemprop=\"datePublished\" content=\"2026-12-28T08:13:17Z\"&gt;&lt;/meta&gt;&lt;meta itemprop=\"name\" content=\"Formal complaint regarding recent ChatGPT up...",
+      "url": "https://community.openai.com/t/formal-complaint-regarding-recent-chatgpt-updates-and-removal-of-functionality/1449926",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/formal-complaint-regarding-recent-chatgpt-updates-and-removal-of-functionality/1449926",
+      "credibility": "P0",
+      "publishedAt": "2026-12-28T08:13:17.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798525480099-5",
+      "title": "OpenAI Developer Community",
+      "summary": "&lt;td class=\"main-link\"&gt; &lt;meta itemprop=\"position\" content=\"10\"&gt;&lt;/meta&gt; &lt;span class=\"link-top-line\"&gt; &lt;a href=\" class=\"title r...",
+      "url": "https://community.openai.com/latest?no_definitions=true&page=1",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/latest?no_definitions=true&page=1",
+      "credibility": "P0",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -68,9 +165,9 @@
     }
   ],
   "highlights": {
-    "p0Count": 4,
+    "p0Count": 10,
     "p1Count": 0,
     "p2Count": 0
   },
-  "summary": "🔥 官方动态：4条（platform等）"
+  "summary": "🔥 官方动态：10条（community等）"
 }
