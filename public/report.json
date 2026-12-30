@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T06:24:40.099Z",
-  "totalItems": 10,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T05:30:30.138Z",
+  "totalItems": 13,
   "items": [
     {
-      "id": "news-1798525480099-7",
-      "title": "Unresolved OpenAI Support Case #21805573 – Request for Status Update - ChatGPT - OpenAI Developer Community",
-      "summary": "I opened Support Case #21805573 on December 3, 2026, submitted the requested chat details and Meta hold information, and sent follow-up emails on Dece...",
-      "url": "https://community.openai.com/t/unresolved-openai-support-case-21805573-request-for-status-update/1450801",
+      "id": "news-1798608630137-1",
+      "title": "OpenAI, please be more transparent about why you make decisions that affect how we use ChatGPT - Forum feedback - OpenAI Developer Community",
+      "summary": "At some point, that changed.&lt;/p&gt; &lt;p&gt;I’ve actually found myself wondering whether OpenAI has intentionally made certain aspects of its voic...",
+      "url": "https://community.openai.com/t/openai-please-be-more-transparent-about-why-you-make-decisions-that-affect-how-we-use-chatgpt/1451405",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/unresolved-openai-support-case-21805573-request-for-status-update/1450801",
+      "sourceUrl": "https://community.openai.com/t/openai-please-be-more-transparent-about-why-you-make-decisions-that-affect-how-we-use-chatgpt/1451405",
       "credibility": "P0",
-      "publishedAt": "2026-12-29T03:02:45.000Z",
+      "publishedAt": "2026-12-30T02:20:48.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -20,14 +20,14 @@
       ]
     },
     {
-      "id": "news-1798525480099-4",
-      "title": "ChatGPT in a three-dimensional environment - Feature requests - OpenAI Developer Community",
-      "summary": "&lt;meta itemprop=\"keywords\" content=\"chatgpt\"&gt;&lt;/meta&gt; &lt;div&gt;&lt;meta itemprop=\"answerCount\" content=\"1\"&gt;&lt;/meta&gt;&lt;meta itempr...",
-      "url": "https://community.openai.com/t/chatgpt-in-a-three-dimensional-environment/1450798",
+      "id": "news-1798608630138-9",
+      "title": "Please give ChatGPT users back 5.6 Sol - Feature requests - OpenAI Developer Community",
+      "summary": "December 30, 2026, 2:03am &lt;/time&gt; &lt;meta itemprop=\"dateModified\" content=\"2026-12-30T02:03:53Z\"&gt;&lt;/meta&gt; &lt;span&gt;1&lt;/span&gt; &l...",
+      "url": "https://community.openai.com/t/please-give-chatgpt-users-back-5-6-sol/1451392",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/chatgpt-in-a-three-dimensional-environment/1450798",
+      "sourceUrl": "https://community.openai.com/t/please-give-chatgpt-users-back-5-6-sol/1451392",
       "credibility": "P0",
-      "publishedAt": "2026-12-29T02:46:32.000Z",
+      "publishedAt": "2026-12-30T02:03:53.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -36,78 +36,14 @@
       ]
     },
     {
-      "id": "news-1798525480099-6",
-      "title": "To the open AI product development and engineering teams - ChatGPT / Feature requests - OpenAI Developer Community",
-      "summary": "ChatGPT could retrieve the previously discussed product, confirm the exact item, colour and price, check delivery details and, with the user’s explici...",
-      "url": "https://community.openai.com/t/to-the-open-ai-product-development-and-engineering-teams/1450785",
+      "id": "news-1798608630137-5",
+      "title": "Stop Underutilizing Your Own Strengths: OpenAI's Memory Infrastructure and Product Strategy - Feature requests - OpenAI Developer Community",
+      "summary": "not established by the examined documentation&lt;/td&gt; &lt;/tr&gt; &lt;tr&gt; &lt;td&gt;Claude Free&lt;/td&gt; &lt;td&gt;Categorized individual entr...",
+      "url": "https://community.openai.com/t/stop-underutilizing-your-own-strengths-openais-memory-infrastructure-and-product-strategy/1451377",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/to-the-open-ai-product-development-and-engineering-teams/1450785",
+      "sourceUrl": "https://community.openai.com/t/stop-underutilizing-your-own-strengths-openais-memory-infrastructure-and-product-strategy/1451377",
       "credibility": "P0",
-      "publishedAt": "2026-12-29T02:18:29.000Z",
-      "category": "tech",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1798525480099-9",
-      "title": "Daily Papers - Hugging Face",
-      "summary": "# AtmosERC: Modeling Dialogue-Level Affective Atmosphere for Emotion Recognition in Conversation\nEmotion Recognition in Conversation (ERC) aims to pre...",
-      "url": "https://huggingface.co/papers?q=affective+priors",
-      "source": "huggingface",
-      "sourceUrl": "https://huggingface.co/papers?q=affective+priors",
-      "credibility": "P0",
-      "publishedAt": "2026-12-28T20:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "AI",
-        "LLM",
-        "benchmark"
-      ]
-    },
-    {
-      "id": "news-1798525480099-8",
-      "title": "Daily Papers - Hugging Face",
-      "summary": "# How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches\nAI coding agents write code faster tha...",
-      "url": "https://huggingface.co/papers?q=Opus+5.5",
-      "source": "huggingface",
-      "sourceUrl": "https://huggingface.co/papers?q=Opus+5.5",
-      "credibility": "P0",
-      "publishedAt": "2026-12-28T18:00:00.000Z",
-      "category": "tech",
-      "tags": [
-        "Claude",
-        "AI",
-        "Agent"
-      ]
-    },
-    {
-      "id": "news-1798525480099-0",
-      "title": "Daniel’s Archive — Conceptual Research Note — Silent Model Revision and the Erosion of Accessible Intelligence - ChatGPT - OpenAI Developer Community",
-      "summary": "Anthropic also describes separate targeted training changes to slow advances in specific LLM research capabilities in publicly released models; its in...",
-      "url": "https://community.openai.com/t/daniel-s-archive-conceptual-research-note-silent-model-revision-and-the-erosion-of-accessible-intelligence/1450355",
-      "source": "community",
-      "sourceUrl": "https://community.openai.com/t/daniel-s-archive-conceptual-research-note-silent-model-revision-and-the-erosion-of-accessible-intelligence/1450355",
-      "credibility": "P0",
-      "publishedAt": "2026-12-28T16:54:57.000Z",
-      "category": "research",
-      "tags": [
-        "OpenAI",
-        "GPT",
-        "AI"
-      ]
-    },
-    {
-      "id": "news-1798525480099-1",
-      "title": "AI Doesn't Understand Time Yet",
-      "summary": "# AI Doesn't Understand Time Yet\n## References\n020. Anthropic, Claude Opus 5.6 and Claude Sonnet 5.6 System Card, 2026, link\n021. OpenAI, GPT-Ada Syst...",
-      "url": "https://huggingface.co/blog/innovation64/ai-doesnt-understand-time-yet",
-      "source": "huggingface",
-      "sourceUrl": "https://huggingface.co/blog/innovation64/ai-doesnt-understand-time-yet",
-      "credibility": "P0",
-      "publishedAt": "2026-12-28T14:09:44.000Z",
+      "publishedAt": "2026-12-30T01:33:16.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -116,14 +52,14 @@
       ]
     },
     {
-      "id": "news-1798525480099-3",
-      "title": "Progress at the Expense of Quality? OpenAI Must Reconsider Its Model Retirement Policy - Feature requests - OpenAI Developer Community",
-      "summary": "OpenAI Must Reconsider Its Model Retirement Policy\"&gt;&lt;/meta&gt; &lt;link href=\" &lt;meta itemprop=\"position\" content=\"3\"&gt;&lt;/meta&gt; &lt;/sp...",
-      "url": "https://community.openai.com/t/progress-at-the-expense-of-quality-openai-must-reconsider-its-model-retirement-policy/1449993",
+      "id": "news-1798608630138-10",
+      "title": "Keep long chats going when the context window fills - Use cases and examples - OpenAI Developer Community",
+      "summary": "&lt;header&gt;&lt;a href=\"/\"&gt;OpenAI Developer Community&lt;/a&gt; &lt;/header&gt; &lt;div id=\"main-outlet\" class=\"wrap\"&gt; &lt;div id=\"topic-title...",
+      "url": "https://community.openai.com/t/keep-long-chats-going-when-the-context-window-fills/1451246",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/progress-at-the-expense-of-quality-openai-must-reconsider-its-model-retirement-policy/1449993",
+      "sourceUrl": "https://community.openai.com/t/keep-long-chats-going-when-the-context-window-fills/1451246",
       "credibility": "P0",
-      "publishedAt": "2026-12-28T10:39:39.000Z",
+      "publishedAt": "2026-12-29T19:48:58.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -132,14 +68,14 @@
       ]
     },
     {
-      "id": "news-1798525480099-2",
-      "title": "Formal complaint regarding recent ChatGPT updates and removal of functionality - ChatGPT - OpenAI Developer Community",
-      "summary": "itemprop=\"datePublished\" content=\"2026-12-28T08:13:17Z\"&gt;&lt;/meta&gt;&lt;meta itemprop=\"name\" content=\"Formal complaint regarding recent ChatGPT up...",
-      "url": "https://community.openai.com/t/formal-complaint-regarding-recent-chatgpt-updates-and-removal-of-functionality/1449926",
+      "id": "news-1798608630137-6",
+      "title": "Idea for OpenAI: Legacy ChatGPT for retired chat models, with a SETI@home-style compute option - Feature requests - OpenAI Developer Community",
+      "summary": "for OpenAI: Legacy ChatGPT for retired chat models, with a SETI@home-style compute option\"&gt;&lt;/meta&gt; &lt;link href=\" &lt;meta itemprop=\"datePub...",
+      "url": "https://community.openai.com/t/idea-for-openai-legacy-chatgpt-for-retired-chat-models-with-a-seti-home-style-compute-option/1451105",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/t/formal-complaint-regarding-recent-chatgpt-updates-and-removal-of-functionality/1449926",
+      "sourceUrl": "https://community.openai.com/t/idea-for-openai-legacy-chatgpt-for-retired-chat-models-with-a-seti-home-style-compute-option/1451105",
       "credibility": "P0",
-      "publishedAt": "2026-12-28T08:13:17.000Z",
+      "publishedAt": "2026-12-29T14:36:20.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
@@ -148,26 +84,138 @@
       ]
     },
     {
-      "id": "news-1798525480099-5",
-      "title": "OpenAI Developer Community",
-      "summary": "&lt;td class=\"main-link\"&gt; &lt;meta itemprop=\"position\" content=\"10\"&gt;&lt;/meta&gt; &lt;span class=\"link-top-line\"&gt; &lt;a href=\" class=\"title r...",
-      "url": "https://community.openai.com/latest?no_definitions=true&page=1",
+      "id": "news-1798608630137-4",
+      "title": "An Open Message to OpenAI: AI Should Empower Humanity, Never Dominate Human Intelligence - Feature requests - OpenAI Developer Community",
+      "summary": "&lt;header&gt;&lt;a href=\"/\"&gt;OpenAI Developer Community&lt;/a&gt; &lt;/header&gt; &lt;div id=\"main-outlet\" class=\"wrap\"&gt; &lt;div id=\"topic-title...",
+      "url": "https://community.openai.com/t/an-open-message-to-openai-ai-should-empower-humanity-never-dominate-human-intelligence/1451039",
       "source": "community",
-      "sourceUrl": "https://community.openai.com/latest?no_definitions=true&page=1",
+      "sourceUrl": "https://community.openai.com/t/an-open-message-to-openai-ai-should-empower-humanity-never-dominate-human-intelligence/1451039",
       "credibility": "P0",
-      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "publishedAt": "2026-12-29T12:41:55.000Z",
       "category": "tech",
       "tags": [
         "OpenAI",
         "GPT",
         "AI"
+      ]
+    },
+    {
+      "id": "news-1798608630137-2",
+      "title": "ChatGPT Sites update blocked before source synchronization — urgent year-end release - Bugs - OpenAI Developer Community",
+      "summary": "— urgent year-end release\"&gt;&lt;/meta&gt; &lt;link href=\" &lt;meta itemprop=\"datePublished\" content=\"2026-12-29T09:26:27Z\"&gt;&lt;/meta&gt; &lt;meta...",
+      "url": "https://community.openai.com/t/chatgpt-sites-update-blocked-before-source-synchronization-urgent-year-end-release/1450978",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/chatgpt-sites-update-blocked-before-source-synchronization-urgent-year-end-release/1450978",
+      "credibility": "P0",
+      "publishedAt": "2026-12-29T09:26:27.000Z",
+      "category": "product",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798608630138-12",
+      "title": "Hooks reference - Claude Code Docs",
+      "summary": "> ## Documentation Index\n> \n> \n> Fetch the complete documentation index at:/docs/llms.txt\n> \n> \n> Use this file to discover all available pages before...",
+      "url": "https://docs.anthropic.com/en/docs/claude-code/hooks",
+      "source": "docs",
+      "sourceUrl": "https://docs.anthropic.com/en/docs/claude-code/hooks",
+      "credibility": "P0",
+      "publishedAt": "2026-12-29T08:55:57.000Z",
+      "category": "tech",
+      "tags": [
+        "Claude",
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "id": "news-1798608630137-7",
+      "title": "OpenAI’s Business Strategy Is Failing Its Customers — Resets Are Not Solutions, and Innovation Is Not a Substitute for Value - ChatGPT - OpenAI Developer Community",
+      "summary": "A company may understand artificial intelligence exceptionally well while failing to understand the people who use it.\n\nThat distinction is precisely ...",
+      "url": "https://community.openai.com/t/openai-s-business-strategy-is-failing-its-customers-resets-are-not-solutions-and-innovation-is-not-a-substitute-for-value/1450892",
+      "source": "community",
+      "sourceUrl": "https://community.openai.com/t/openai-s-business-strategy-is-failing-its-customers-resets-are-not-solutions-and-innovation-is-not-a-substitute-for-value/1450892",
+      "credibility": "P0",
+      "publishedAt": "2026-12-29T05:49:45.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "AI"
+      ]
+    },
+    {
+      "id": "news-1798608630137-0",
+      "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch",
+      "summary": "# The billion-dollar-round club\nOpenAI: Nvidia backed the ChatGPT maker for the first time in October 2024, reportedly writing a $100 million check as...",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "source": "techcrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "credibility": "P2",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "GPT",
+        "DeepSeek"
+      ]
+    },
+    {
+      "id": "news-1798608630137-3",
+      "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+      "summary": "# Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs\n## 1 Introduction\nConversational assistants with large language models (LLM...",
+      "url": "https://arxiv.org/html/2612.45291v1",
+      "source": "arxiv",
+      "sourceUrl": "https://arxiv.org/html/2612.45291v1",
+      "credibility": "P2",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "category": "tech",
+      "tags": [
+        "OpenAI",
+        "Claude",
+        "GPT"
+      ]
+    },
+    {
+      "id": "news-1798608630137-8",
+      "title": "Safety Doesn’t Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots",
+      "summary": "# Safety Doesn’t Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots\n## References\n- Gemini robotics: bringing AI into the physical w...",
+      "url": "https://arxiv.org/html/2612.44887v1",
+      "source": "arxiv",
+      "sourceUrl": "https://arxiv.org/html/2612.44887v1",
+      "credibility": "P2",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "category": "tech",
+      "tags": [
+        "GPT",
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "id": "news-1798608630138-11",
+      "title": "AHA: Multi-agent Adversarial Hypothesis Auditfor AI-Generated Text Detection",
+      "summary": "# AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection\n###### Abstract\n\nThe rapid development of large language models (LLMs)...",
+      "url": "https://arxiv.org/html/2612.44501v1",
+      "source": "arxiv",
+      "sourceUrl": "https://arxiv.org/html/2612.44501v1",
+      "credibility": "P2",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "category": "tech",
+      "tags": [
+        "AI",
+        "LLM",
+        "TPU"
       ]
     }
   ],
   "highlights": {
-    "p0Count": 10,
+    "p0Count": 9,
     "p1Count": 0,
-    "p2Count": 0
+    "p2Count": 4
   },
-  "summary": "🔥 官方动态：10条（community等）"
+  "summary": "🔥 官方动态：9条（community等）"
 }
